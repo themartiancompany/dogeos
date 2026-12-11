@@ -101,13 +101,15 @@ pointing to the
   https://github.com/themartiancompany/dogeos-docs)
 repository.
 
-The static binary repsitory, containing logo,
+Documentation has been made available in HTML format on
+[Gitub pages](
+  https://themartiancompany.github.io/dogeos-docs).
+
+The static binary repository, containing logo,
 screenshot and artworks is available for browsing in the
 [`data`](
   https:?/github.com/themartiancompany/dogeos-data)
 submodule.
-
-one
 
 ### Contribute
 
