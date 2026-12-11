@@ -89,6 +89,7 @@ can be found in the
 [documentation](
   https://github.com/themartiancompany/dogeos-docs/tree/master/Build.md).
 
+
 ### Documentation
 
 DogeOS documentation is available in the
@@ -99,6 +100,14 @@ pointing to the
 [`dogeos-docs`](
   https://github.com/themartiancompany/dogeos-docs)
 repository.
+
+The static binary repsitory, containing logo,
+screenshot and artworks is available for browsing in the
+[`data`](
+  https:?/github.com/themartiancompany/dogeos-data)
+submodule.
+
+one
 
 ### Contribute
 
@@ -116,6 +125,7 @@ because DogeOS was Arch Linux with and without Linux, before
 Arch Linux went rogue and became a malevolent project.
 
 To talk about DogeOS on the undeletable Twitter is better though.
+
 
 ### Name controversy
 
