@@ -4,3 +4,6 @@
 [submodule "docs"]
 	path = docs
 	url = https://github.com/themartiancompany/dogeos-docs
+[submodule "website"]
+	path = website
+	url = https://github.com/themartiancompany/dogeos-website

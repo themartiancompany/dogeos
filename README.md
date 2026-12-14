@@ -92,24 +92,26 @@ can be found in the
 
 ### Documentation
 
-DogeOS documentation is available in the
-[docs](
-  docs)
-directory, which contains a git submodule
-pointing to the
-[`dogeos-docs`](
-  https://github.com/themartiancompany/dogeos-docs)
-repository.
+Documentation in HTML format can be consulted in
+HTTP at
+[dogeos.docs.humaninstruentality.org](
+  https://dogeos.docs.humaninstrumentality.org).
 
-Documentation has been made available in HTML format on
-[Gitub pages](
-  https://themartiancompany.github.io/dogeos-docs).
+A mirror of the documentation is published on
+the
+[Github pages](
+  https://themartiancompany.github.io/dogeos-docs)
+of The Martian Company's `docs` documentation
+submodule source code Github mirror at
+[`dogeos-docs`](
+  https://github.com/themartiancompany/dogeos-docs).
 
 The static binary repository, containing logo,
 screenshot and artworks is available for browsing in the
 [`data`](
-  https:?/github.com/themartiancompany/dogeos-data)
+  https://github.com/themartiancompany/dogeos-data)
 submodule.
+
 
 ### Contribute
 
